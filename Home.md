@@ -1,1 +1,1 @@
-# [乡村真心](http://pass)
+# [乡村真心](https://github.com/Smpests/KeepLearning/wiki/%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4)
